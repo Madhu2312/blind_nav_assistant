@@ -1,0 +1,14 @@
+# Blind Navigation Assistant – Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Computer vision
+opencv-python>=4.8.0
+
+# Numerical computing
+numpy>=1.24.0
+
+# YOLOv8 object detection (includes PyTorch)
+ultralytics>=8.0.0
+
+# Offline text-to-speech
+pyttsx3>=2.90

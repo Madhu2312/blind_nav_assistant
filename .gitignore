@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# YOLOv8 model weights (large binary files – download separately)
+*.pt
+*.onnx
+*.engine
+*.torchscript
+
+# Captured screenshots (generated at runtime)
+captures/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Distribution / build
+dist/
+build/
+*.egg-info/
+
